@@ -1,4 +1,4 @@
-# WELCOME TO D3-BLOCK EXAMPLES
+
 ![](https://cdn-images-1.medium.com/max/2000/1*IEwZ5DJLCPmoHPieqTCsdg.png)
 
 LET'S LEARN BY EXPANDING IDEAS COLLECTIVELY :two_hearts:
